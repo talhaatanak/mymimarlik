@@ -157,7 +157,7 @@ button { color: inherit; font: inherit; }
 @media (max-width: 800px) {
   :root { --gutter: 25px; }
   .site-header { height: 76px; }
-  .main-nav { position: fixed; inset: 0; z-index: -1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; background: var(--ink); opacity: 0; visibility: hidden; transform: none; transition: .35s; }
+  .main-nav { position: fixed; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; background: var(--ink); opacity: 0; visibility: hidden; transform: none; transition: .35s; }
   .main-nav a { font-family: var(--serif); font-size: 32px; }
   body.menu-open .main-nav { opacity: 1; visibility: visible; }
   .header-cta { margin-left: auto; margin-right: 20px; font-size: 9px; }.header-cta i { width: 27px; height: 27px; }
