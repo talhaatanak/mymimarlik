@@ -32,6 +32,9 @@ button { color: inherit; font: inherit; }
 .site-nav { position: absolute; left: 50%; display: flex; gap: clamp(20px, 3.2vw, 50px); transform: translateX(-50%); }
 .site-nav a,.header-action { color: #bfc1b7; font: 8px var(--mono); letter-spacing: .1em; transition: color .25s; }
 .site-nav a:hover,.header-action:hover { color: var(--acid); }
+.site-nav .nav-feature-link { display: inline-flex; align-items: center; gap: 6px; }
+.nav-feature-link > span { color: var(--acid); font: 13px/1 var(--body); transition: transform .3s cubic-bezier(.2,.7,.2,1); }
+.nav-feature-link:hover > span,.nav-feature-link:focus-visible > span { transform: translate(3px,-3px) rotate(10deg); }
 .header-action { display: flex; align-items: center; gap: 15px; color: var(--paper); }
 .header-action b { display: grid; width: 30px; height: 30px; place-items: center; color: var(--acid); border: 1px solid var(--line); border-radius: 50%; font-size: 14px; font-weight: 400; transition: .25s; }
 .header-action:hover b { color: var(--black); background: var(--acid); transform: rotate(45deg); }
