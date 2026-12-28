@@ -1,11 +1,11 @@
 (() => {
-  const photo = (name, detail, imageId, alt) => ({
+  const photo = (name, detail, imageId, alt, creditUrl) => ({
     name,
     detail,
     image: `https://images.unsplash.com/photo-${imageId}?auto=format&fit=crop&w=1100&q=82`,
     alt,
     credit: "Unsplash",
-    creditUrl: "https://unsplash.com/?utm_source=mymimarlik&utm_medium=referral"
+    creditUrl: creditUrl || "https://unsplash.com/?utm_source=mymimarlik&utm_medium=referral"
   });
 
   window.galleryCatalog = {
@@ -41,18 +41,18 @@
       number: "01",
       title: "Mutfak",
       kicker: "GÜNÜN MERKEZİ",
-      description: "Açık meşe, sıcak taş ve sade yüzeylerle 10 mutfak fotoğrafı. Yerleşimi ve depolamayı senin alanına göre planlayalım.",
+      description: "Ada mutfaklarından ankastre ve dolap detaylarına uzanan 10 gerçek mutfak fotoğrafı. Yerleşimi ve depolamayı alanına göre planlayalım.",
       items: [
-        photo("Yalın / Açık meşe", "Meşe · Kırık beyaz", "1600607687939-ce8a6c25118c", "Açık tonlarda çağdaş mutfak"),
-        photo("Ada / Doğal taş", "Taş · Sıcak ahşap", "1600210492486-724fe5c67fb0", "Ahşap ve doğal tonlarda mutfak"),
-        photo("Sade / Kum", "Kum beji · Meşe", "1600607687920-4e2a09cf159d", "Sade renklerde ferah mutfak"),
-        photo("Atelier / Ceviz", "Ceviz · Mat krem", "1600210491369-e753d80a41f3", "Ceviz ve krem tonlarında mutfak"),
-        photo("Lento / Açık ton", "Açık meşe · Beyaz", "1600566753190-17f0baa2a6c3", "Açık ahşap detaylı aydınlık mutfak"),
-        photo("Terra / Sıcak", "Toprak · Doğal taş", "1600607687644-c7171b42498f", "Sıcak tonlarda mutfak ve doğal yüzeyler"),
-        photo("Mono / Grafit", "Grafit · Açık meşe", "1600566753086-00f18fb6b3ea", "Koyu ve açık dolapları bir arada kullanan mutfak"),
-        photo("Nord / Ferah", "Adaçayı · Keten", "1600566752355-35792bedcfea", "Yumuşak renklerle tasarlanmış mutfak"),
-        photo("Mira / Şehir", "Taş grisi · Ceviz", "1600573472591-ee6b68d14c68", "Modern şehir dairesinde mutfak"),
-        photo("Arco / Işık", "Krem · Bal meşe", "1616486338812-3dadae4b4ace", "Krem ve ahşap tonlarında mutfak")
+        photo("Beyaz / Grafit", "Beyaz lake · Antrasit tezgâh", "1484154218962-a197022b5858", "Beyaz dolaplı, koyu tezgâhlı modern mutfak", "https://unsplash.com/photos/gray-steel-3-door-refrigerator-near-modular-kitchen-MP0bgaS_d1c"),
+        photo("Açık meşe ada", "Meşe · Gün ışığı", "1502005097973-6a7082348e28", "Açık meşe dolaplı, gün ışığı alan ada mutfak", "https://unsplash.com/photos/white-wooden-kitchen-island-and-cupboard-cabinets-near-glass-panel-door-AQl-J19ocWE"),
+        photo("Yeşil dokunuş", "Beyaz · Doğal bitki", "1565538810643-b5bdb714032a", "Yeşillikler ve ahşap taburelerle beyaz mutfak", "https://unsplash.com/photos/two-brown-wooden-bar-stools-cc0Gg3BegjE"),
+        photo("Gri ada", "Mat gri · Beyaz tezgâh", "1602028915047-37269d1a73f7", "Gri dolaplı ve beyaz adalı modern mutfak", "https://unsplash.com/photos/modern-kitchen-with-grey-cabinets-RwXneIyqxAw"),
+        photo("Bohem siyah", "Siyah · Beyaz · Açık raf", "1609241506098-80fc37c6325f", "Siyah ve beyaz dolaplı bohem mutfak", "https://unsplash.com/photos/white-and-black-kitchen-cabinet-jylx7bVZMIk"),
+        photo("Ceviz & ankastre", "Ahşap · Paslanmaz çelik", "1610733374054-59454fe657cd", "Ahşap dolaplı ve ankastre buzdolaplı mutfak", "https://unsplash.com/photos/brown-and-white-wooden-kitchen-cabinet-DQpUeNzRj6s"),
+        photo("Rustik ada", "Ahşap · Bar taburesi", "1628797285815-453c1d0d21e3", "Ahşap ada ve tabureleri olan rustik mutfak", "https://unsplash.com/photos/rustic-kitchen-with-wooden-island-and-stools-YABErdnJPGc"),
+        photo("Mermer ada", "Beyaz dolap · Mermer", "1682888813913-e13f18692019", "Mermer adalı ve beyaz dolaplı geniş mutfak", "https://unsplash.com/photos/a-large-kitchen-with-a-marble-island-and-white-cabinets-o-uPDNNSsDA"),
+        photo("Ahşap zemin", "Açık yüzey · Doğal ton", "1737233463795-34fccdfc67bb", "Ahşap zeminli, beyaz duvarlı mutfak", "https://unsplash.com/photos/a-kitchen-with-a-wooden-floor-and-white-walls-Xx02G9SYjlY"),
+        photo("Bar adası", "Mermer · Bar taburesi", "1785535573585-8f962fa3cda5", "Mermer adalı ve bar tabureli modern mutfak", "https://unsplash.com/photos/modern-kitchen-with-a-large-marble-island-and-bar-stools-xCAMk7wFZC4")
       ]
     },
     mdf: {
