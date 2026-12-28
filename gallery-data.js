@@ -13,7 +13,7 @@
       number: "03",
       title: "Kapı",
       kicker: "İLK BAKIŞTA DOĞRU",
-      description: "Ahşap dokulardan renkli girişlere, gerçek mekânlardan 20 kapı fotoğrafı. Beğendiğin örneği ölçüne ve evinin tarzına göre birlikte yorumlayalım.",
+      description: "Ölçüye özel iç kapı tasarımları için ahşap, lake ve modern model fikirlerini inceleyin. My Mimarlık, Esenyurt, Avcılar ve İstanbul'da hizmet verir.",
       items: [
         photo("Koyu ahşap panel", "Ahşap · Klasik çizgi", "1536160885591-301854e2ed04", "Koyu ahşap panelli kapı"),
         photo("Doğal ahşap kapı", "Ahşap · Sade yüzey", "1544641724-73f0d1bee38b", "Beyaz duvar önünde kapalı ahşap kapı"),
@@ -41,7 +41,7 @@
       number: "01",
       title: "Mutfak",
       kicker: "GÜNÜN MERKEZİ",
-      description: "Ada mutfaklarından ankastre ve dolap detaylarına uzanan 10 gerçek mutfak fotoğrafı. Yerleşimi ve depolamayı alanına göre planlayalım.",
+      description: "Ölçüye özel mutfak dolabı, tezgâh ve depolama tasarımları. My Mimarlık, Esenyurt, Avcılar ve İstanbul genelinde mutfak projeleri üretir.",
       items: [
         photo("Beyaz / Grafit", "Beyaz lake · Antrasit tezgâh", "1484154218962-a197022b5858", "Beyaz dolaplı, koyu tezgâhlı modern mutfak", "https://unsplash.com/photos/gray-steel-3-door-refrigerator-near-modular-kitchen-MP0bgaS_d1c"),
         photo("Açık meşe ada", "Meşe · Gün ışığı", "1502005097973-6a7082348e28", "Açık meşe dolaplı, gün ışığı alan ada mutfak", "https://unsplash.com/photos/white-wooden-kitchen-island-and-cupboard-cabinets-near-glass-panel-door-AQl-J19ocWE"),
@@ -59,7 +59,7 @@
       number: "02",
       title: "MDF özel işler",
       kicker: "SANA ÖZEL. TAM ÖLÇÜ.",
-      description: "TV üniteleri, duvar rafları ve niş çözümleri için gerçek iç mekân fotoğrafları. Boş duvarları işlevli, karakterli alanlara dönüştür.",
+      description: "Ölçüye özel MDF mobilya; TV ünitesi, duvar paneli, raf ve niş çözümleri. My Mimarlık, Esenyurt, Avcılar ve İstanbul genelinde üretim yapar.",
       items: [
         photo("TV ünitesi", "Ahşap · Medya duvarı", "1746439324747-bdda31a83533", "Modern ahşap TV ünitesi"),
         photo("Kitaplıklı duvar", "Ahşap · Açık raf", "1588111948296-83a8e036e004", "Oturma alanında ahşap kitap rafları"),
@@ -72,7 +72,7 @@
       number: "04",
       title: "Banyo",
       kicker: "KÜÇÜK ALAN. AKILLI ÇÖZÜM.",
-      description: "Lavabo altı dolaplar, geniş aynalar ve sakin malzeme birliktelikleri için banyo fotoğraf galerisi. Neme uygun çözümü birlikte seçelim.",
+      description: "Ölçüye özel banyo dolabı, lavabo altı ünite ve depolama çözümleri. My Mimarlık, Esenyurt, Avcılar ve İstanbul'da proje hizmeti sunar.",
       items: [
         photo("Yeşil çift lavabo", "Yeşil lake · Mermer", "1682888818696-906287d759f5", "Mermer tezgâhlı ve yeşil dolaplı banyo"),
         photo("Çift lavabo", "Mermer · Sıcak metal", "1564540579594-0930edb6de43", "İki lavabo ve geniş aynalara sahip banyo"),
@@ -85,7 +85,7 @@
       number: "05",
       title: "Parke & zemin",
       kicker: "BASTIĞIN YERDEN BAŞLAR.",
-      description: "Herringbone, doğal ahşap ve açık tonlu zeminlerden gerçek fotoğraflar. Renk ve döşeme yönünü mekânın ışığına göre değerlendirelim.",
+      description: "Parke ve zemin kaplama fikirleri; ahşap tonları, balıksırtı desenler ve bitiş örnekleri. My Mimarlık, Esenyurt, Avcılar ve İstanbul'da hizmet verir.",
       items: [
         photo("Balıksırtı parke", "Meşe · Balıksırtı", "1761053130711-2515ef532bb5", "Balıksırtı desenli ahşap zemin"),
         photo("Sıcak ahşap zemin", "Ahşap · Herringbone", "1548268364-3acee266b695", "Herringbone desenli ahşap parke"),
@@ -98,7 +98,7 @@
       number: "06",
       title: "Dolap & vestiyer",
       kicker: "HER ŞEYİN BİR YERİ VAR.",
-      description: "Gömme dolap, giyinme odası ve düzenli depolama için fotoğraf örnekleri. İç düzeni ve ölçüyü kullanım alışkanlıklarına göre kuralım.",
+      description: "Ölçüye özel gömme dolap, gardırop, vestiyer ve depolama fikirleri. My Mimarlık, Esenyurt, Avcılar ve İstanbul genelinde proje hizmeti sunar.",
       items: [
         photo("Giyinme odası", "Açık raf · Ayna", "1672137233327-37b0c1049e77", "Ayna ve oturma alanı olan giyinme odası"),
         photo("Düzenli gardırop", "Raf · Askı alanı", "1778731660303-1fa5ede75477", "Düzenli kıyafet ve raflara sahip modern giyinme odası"),
