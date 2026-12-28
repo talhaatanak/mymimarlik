@@ -20,6 +20,7 @@
       </a>
       <nav class="site-nav" aria-label="Ana navigasyon">
         <a href="#showroom">SHOWROOM</a>
+        <a href="#galeri">GALERİ</a>
         <a href="#malzeme">MALZEME ARŞİVİ</a>
         <a href="#surec">NASIL ÇALIŞIR</a>
       </nav>
@@ -104,6 +105,23 @@
         <p class="showroom-footnote"><span>✳</span> Her iş, kendi ölçüsüne ve malzemesine göre projelendirilir.</p>
       </section>
 
+      <section class="gallery-section section-shell" id="galeri" aria-labelledby="gallery-title">
+        <div class="section-top"><span><i class="status-dot"></i> 02 / TASARIM GALERİSİ</span><span>İLHAMINI BUL <b>30 ÖRNEK</b></span></div>
+        <div class="gallery-heading">
+          <div><p class="eyebrow">KAYDIR. İNCELE. SANA AİT OLANI BUL.</p><h2 id="gallery-title">BİR MODEL<br><em>SEÇ.</em></h2></div>
+          <p>Kapı ve mutfak fikirlerini yakından incele. Beğendiğin örneği seç, birlikte ölçüne ve malzemene uyarlayalım.</p>
+        </div>
+        <div class="gallery-toolbar">
+          <div class="gallery-tabs" role="tablist" aria-label="Tasarım galerisi">
+            <button class="gallery-tab is-active" id="gallery-tab-doors" type="button" role="tab" aria-selected="true" aria-controls="gallery-grid" data-gallery="doors">KAPILAR <span>20</span></button>
+            <button class="gallery-tab" id="gallery-tab-kitchens" type="button" role="tab" aria-selected="false" aria-controls="gallery-grid" data-gallery="kitchens">MUTFAKLAR <span>10</span></button>
+          </div>
+          <span class="gallery-hint"><kbd>↗</kbd> MODELİ BÜYÜT</span>
+        </div>
+        <div class="gallery-grid" id="gallery-grid" role="tabpanel" aria-labelledby="gallery-tab-doors"></div>
+        <p class="gallery-disclaimer"><span>✳</span> Galeri fikir vermesi içindir. Ölçü, malzeme ve renk seçimi projeye özel netleştirilir.</p>
+      </section>
+
       <section class="material-section section-shell" id="malzeme">
         <div class="section-top"><span><i class="status-dot"></i> 02 / MALZEME ARŞİVİ</span><span>YAKINDAN TANIŞ</span></div>
         <div class="material-layout">
@@ -134,17 +152,42 @@
           <p class="eyebrow"><span class="status-dot"></span> YENİ PROJE / YENİ HİKÂYE</p>
           <h2>YERİNİ<br><em>AÇALIM.</em></h2>
           <p>Bir fotoğraf, kabataslak bir çizim ya da aklındaki fikirle gel. İlk adımı birlikte atalım.</p>
-          <a class="contact-link" href="mailto:merhaba@mymimarlik.com?subject=Yeni%20proje%20hakk%C4%B1nda"><span>PROJENİ ANLAT</span><b>↗</b></a>
+          <a class="contact-link" href="mailto:info@mymimarl%C4%B1k.onrender.com?subject=Yeni%20proje%20hakk%C4%B1nda"><span>PROJENİ ANLAT</span><b>↗</b></a>
         </div>
         <div class="contact-orbit" aria-hidden="true"><span>MYM</span><i>ÜRETİM BAŞLASIN</i></div>
         <footer class="site-footer">
           <a class="footer-brand" href="#basla">MYM<span>®</span></a>
           <p>ÖLÇÜYE ÖZEL ÜRETİM<br><span>MUTFAK · MDF · KAPI · BANYO · PARKE</span></p>
-          <a href="mailto:merhaba@mymimarlik.com">MERHABA@MYMIMARLIK.COM ↗</a>
+          <a href="mailto:info@mymimarl%C4%B1k.onrender.com">INFO@MYMİMARLIK.ONRENDER.COM ↗</a>
           <span>© 2027 MY MİMARLIK ATÖLYE</span>
         </footer>
       </section>
     </main>
+    <details class="contact-dock">
+      <summary><span><i class="status-dot"></i> HIZLI İLETİŞİM</span><b class="dock-toggle">+</b></summary>
+      <div class="dock-content">
+        <p class="dock-heading">ATÖLYEYLE TANIŞ</p>
+        <div class="dock-contact">
+          <span class="dock-avatar">İA</span><span class="dock-name"><strong>İbrahim Atanak</strong><small>0536 481 7398 · WHATSAPP</small></span>
+          <a href="https://wa.me/905364817398" target="_blank" rel="noopener noreferrer" aria-label="İbrahim Atanak ile WhatsApp üzerinden iletişim">WA</a>
+          <a href="tel:+905364817398" aria-label="İbrahim Atanak'ı ara">↗</a>
+        </div>
+        <div class="dock-contact">
+          <span class="dock-avatar">EE</span><span class="dock-name"><strong>Emre Erduğan</strong><small>0543 848 2518 · WHATSAPP</small></span>
+          <a href="https://wa.me/905438482518" target="_blank" rel="noopener noreferrer" aria-label="Emre Erduğan ile WhatsApp üzerinden iletişim">WA</a>
+          <a href="tel:+905438482518" aria-label="Emre Erduğan'ı ara">↗</a>
+        </div>
+        <a class="dock-email" href="mailto:info@mymimarl%C4%B1k.onrender.com"><span>@</span><span><strong>INFO@MYMİMARLIK.ONRENDER.COM</strong><small>E-POSTA İLE YAZ</small></span><b>↗</b></a>
+        <p class="dock-note">Render e-posta kutusu barındırmaz; teslimat için ayrıca posta sağlayıcısı gerekir.</p>
+      </div>
+    </details>
+    <dialog class="design-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-shell">
+        <button class="dialog-close" type="button" aria-label="Galeriyi kapat">×</button>
+        <div class="dialog-preview"></div>
+        <div class="dialog-info"><p class="eyebrow">MYM / TASARIM ARŞİVİ</p><span class="dialog-type"></span><h2 id="dialog-title"></h2><p class="dialog-material"></p><a class="dialog-ask" href="mailto:info@mymimarl%C4%B1k.onrender.com">BU MODELİ KONUŞALIM <b>↗</b></a></div>
+      </div>
+    </dialog>
     <div class="scroll-meter" aria-hidden="true"><span></span></div>
     <script src="script.js"></script>
   </body>
