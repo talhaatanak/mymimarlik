@@ -76,7 +76,7 @@ navToggle.addEventListener("click", () => {
   navToggle.setAttribute("aria-expanded", String(isOpen));
   navToggle.setAttribute("aria-label", isOpen ? "Menüyü kapat" : "Menüyü aç");
 });
-document.querySelectorAll(".site-nav a").forEach((link) => {
+document.querySelectorAll(".site-nav a, .mobile-nav-feature").forEach((link) => {
   link.addEventListener("click", () => {
     document.body.classList.remove("menu-open");
     navToggle.setAttribute("aria-expanded", "false");
